@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\visual projects\\PR-23.101-Filyaev-var3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{18B078F6-3FFA-4225-AD83-ED8B97FEDABC}|PR-23.101-Filyaev-var3\\PR-23.101-Filyaev-var3.csproj|c:\\users\\user\\desktop\\visual projects\\pr-23.101-filyaev-var3\\pr-23.101-filyaev-var3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18B078F6-3FFA-4225-AD83-ED8B97FEDABC}|PR-23.101-Filyaev-var3\\PR-23.101-Filyaev-var3.csproj|solutionrelative:pr-23.101-filyaev-var3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18B078F6-3FFA-4225-AD83-ED8B97FEDABC}|PR-23.101-Filyaev-var3\\PR-23.101-Filyaev-var3.csproj|C:\\Users\\user\\Desktop\\visual projects\\PR-23.101-Filyaev-var3\\pr-23.101-filyaev-var3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{18B078F6-3FFA-4225-AD83-ED8B97FEDABC}|PR-23.101-Filyaev-var3\\PR-23.101-Filyaev-var3.csproj|solutionrelative:pr-23.101-filyaev-var3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18B078F6-3FFA-4225-AD83-ED8B97FEDABC}|PR-23.101-Filyaev-var3\\PR-23.101-Filyaev-var3.csproj|C:\\Users\\user\\Desktop\\visual projects\\PR-23.101-Filyaev-var3\\pr-23.101-filyaev-var3\\entities\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{18B078F6-3FFA-4225-AD83-ED8B97FEDABC}|PR-23.101-Filyaev-var3\\PR-23.101-Filyaev-var3.csproj|solutionrelative:pr-23.101-filyaev-var3\\entities\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18B078F6-3FFA-4225-AD83-ED8B97FEDABC}|PR-23.101-Filyaev-var3\\PR-23.101-Filyaev-var3.csproj|C:\\Users\\user\\Desktop\\visual projects\\PR-23.101-Filyaev-var3\\pr-23.101-filyaev-var3\\entities\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18B078F6-3FFA-4225-AD83-ED8B97FEDABC}|PR-23.101-Filyaev-var3\\PR-23.101-Filyaev-var3.csproj|solutionrelative:pr-23.101-filyaev-var3\\entities\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1268,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 30,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\PR-23.101-Filyaev-var3\\PR-23.101-Filyaev-var3\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PR-23.101-Filyaev-var3\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\PR-23.101-Filyaev-var3\\PR-23.101-Filyaev-var3\\MainWindow.xaml.cs",
+              "RelativeToolTip": "PR-23.101-Filyaev-var3\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T18:27:40.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Model1.Context.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\PR-23.101-Filyaev-var3\\PR-23.101-Filyaev-var3\\Entities\\Model1.Context.cs",
+              "RelativeDocumentMoniker": "PR-23.101-Filyaev-var3\\Entities\\Model1.Context.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\PR-23.101-Filyaev-var3\\PR-23.101-Filyaev-var3\\Entities\\Model1.Context.cs",
+              "RelativeToolTip": "PR-23.101-Filyaev-var3\\Entities\\Model1.Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T18:36:44.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\PR-23.101-Filyaev-var3\\PR-23.101-Filyaev-var3\\Entities\\Model1.edmx",
+              "RelativeDocumentMoniker": "PR-23.101-Filyaev-var3\\Entities\\Model1.edmx",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\PR-23.101-Filyaev-var3\\PR-23.101-Filyaev-var3\\Entities\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "PR-23.101-Filyaev-var3\\Entities\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-04-07T18:35:54.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\PR-23.101-Filyaev-var3\\PR-23.101-Filyaev-var3\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "PR-23.101-Filyaev-var3\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\PR-23.101-Filyaev-var3\\PR-23.101-Filyaev-var3\\MainWindow.xaml",
+              "RelativeToolTip": "PR-23.101-Filyaev-var3\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-07T18:27:42.375Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

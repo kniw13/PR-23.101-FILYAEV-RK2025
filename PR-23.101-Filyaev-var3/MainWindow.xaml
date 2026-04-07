@@ -1,0 +1,32 @@
+﻿<Window x:Class="PR_23._101_Filyaev_var3.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Поиск дисциплин" Height="450" Width="700">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10">
+            <Label Content="Название дисциплины:" VerticalAlignment="Center"/>
+            <TextBox x:Name="SearchTextBox" Width="250" Margin="5,0"/>
+            <Label Content="Сортировка:" VerticalAlignment="Center" Margin="15,0,0,0"/>
+            <ComboBox x:Name="SortComboBox" Width="180" Margin="5,0">
+                <ComboBoxItem Content="Без сортировки" IsSelected="True"/>
+                <ComboBoxItem Content="По возрастанию названия"/>
+                <ComboBoxItem Content="По убыванию названия"/>
+            </ComboBox>
+            <Button x:Name="SearchButton" Content="Поиск" Width="80" Margin="15,0,0,0" 
+                    Click="SearchButton_Click"/>
+        </StackPanel>
+
+        <DataGrid x:Name="LoadData" Grid.Row="2" AutoGenerateColumns="False" IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding IdDiscipline}" Width="50"/>
+                <DataGridTextColumn Header="Название дисциплины" Binding="{Binding Title}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>
